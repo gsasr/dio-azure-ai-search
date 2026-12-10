@@ -1,0 +1,26 @@
+[
+  {
+    "nome": "inventario",
+    "consulta": {"search":"*","count":true,"select":"id,unidade,nota,titulo","orderby":"id asc"}
+  },
+  {
+    "nome": "cafe",
+    "consulta": {"search":"café","searchFields":"conteudo","count":true,"select":"id,unidade,nota,titulo","orderby":"id asc"}
+  },
+  {
+    "nome": "cafe-centro",
+    "consulta": {"search":"café","searchFields":"conteudo","filter":"unidade eq 'Centro'","count":true,"select":"id,unidade,nota,titulo","orderby":"id asc"}
+  },
+  {
+    "nome": "notas-baixas",
+    "consulta": {"search":"*","filter":"nota le 2","count":true,"select":"id,unidade,nota,titulo","orderby":"nota asc,id asc"}
+  },
+  {
+    "nome": "frase-cafe-frio",
+    "consulta": {"search":"\"café frio\"","searchFields":"conteudo","count":true,"select":"id,unidade,nota,titulo","orderby":"id asc"}
+  },
+  {
+    "nome": "termos-cafe-frio",
+    "consulta": {"search":"café frio","searchMode":"all","searchFields":"conteudo","count":true,"select":"id,unidade,nota,titulo","orderby":"id asc"}
+  }
+]

@@ -1,0 +1,155 @@
+{
+  "ambiente": "SQLite FTS5",
+  "documentos_ingeridos": 8,
+  "consultas": [
+    {
+      "nome": "inventario",
+      "total": 8,
+      "documentos": [
+        {
+          "id": "av-01",
+          "unidade": "Centro",
+          "nota": 5,
+          "titulo": "Caf\u00e9 e atendimento"
+        },
+        {
+          "id": "av-02",
+          "unidade": "Centro",
+          "nota": 2,
+          "titulo": "Espera no balc\u00e3o"
+        },
+        {
+          "id": "av-03",
+          "unidade": "Centro",
+          "nota": 4,
+          "titulo": "Bom para trabalhar"
+        },
+        {
+          "id": "av-04",
+          "unidade": "Jardins",
+          "nota": 5,
+          "titulo": "Op\u00e7\u00f5es no card\u00e1pio"
+        },
+        {
+          "id": "av-05",
+          "unidade": "Jardins",
+          "nota": 3,
+          "titulo": "Fila no s\u00e1bado"
+        },
+        {
+          "id": "av-06",
+          "unidade": "Jardins",
+          "nota": 2,
+          "titulo": "Pedido frio"
+        },
+        {
+          "id": "av-07",
+          "unidade": "Vila Nova",
+          "nota": 4,
+          "titulo": "Pausa no trabalho"
+        },
+        {
+          "id": "av-08",
+          "unidade": "Vila Nova",
+          "nota": 1,
+          "titulo": "Pedido com atraso"
+        }
+      ]
+    },
+    {
+      "nome": "cafe",
+      "total": 4,
+      "documentos": [
+        {
+          "id": "av-01",
+          "unidade": "Centro",
+          "nota": 5,
+          "titulo": "Caf\u00e9 e atendimento"
+        },
+        {
+          "id": "av-02",
+          "unidade": "Centro",
+          "nota": 2,
+          "titulo": "Espera no balc\u00e3o"
+        },
+        {
+          "id": "av-06",
+          "unidade": "Jardins",
+          "nota": 2,
+          "titulo": "Pedido frio"
+        },
+        {
+          "id": "av-07",
+          "unidade": "Vila Nova",
+          "nota": 4,
+          "titulo": "Pausa no trabalho"
+        }
+      ]
+    },
+    {
+      "nome": "cafe-centro",
+      "total": 2,
+      "documentos": [
+        {
+          "id": "av-01",
+          "unidade": "Centro",
+          "nota": 5,
+          "titulo": "Caf\u00e9 e atendimento"
+        },
+        {
+          "id": "av-02",
+          "unidade": "Centro",
+          "nota": 2,
+          "titulo": "Espera no balc\u00e3o"
+        }
+      ]
+    },
+    {
+      "nome": "notas-baixas",
+      "total": 3,
+      "documentos": [
+        {
+          "id": "av-08",
+          "unidade": "Vila Nova",
+          "nota": 1,
+          "titulo": "Pedido com atraso"
+        },
+        {
+          "id": "av-02",
+          "unidade": "Centro",
+          "nota": 2,
+          "titulo": "Espera no balc\u00e3o"
+        },
+        {
+          "id": "av-06",
+          "unidade": "Jardins",
+          "nota": 2,
+          "titulo": "Pedido frio"
+        }
+      ]
+    },
+    {
+      "nome": "frase-cafe-frio",
+      "total": 0,
+      "documentos": []
+    },
+    {
+      "nome": "termos-cafe-frio",
+      "total": 2,
+      "documentos": [
+        {
+          "id": "av-02",
+          "unidade": "Centro",
+          "nota": 2,
+          "titulo": "Espera no balc\u00e3o"
+        },
+        {
+          "id": "av-06",
+          "unidade": "Jardins",
+          "nota": 2,
+          "titulo": "Pedido frio"
+        }
+      ]
+    }
+  ]
+}

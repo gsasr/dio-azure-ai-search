@@ -1,0 +1,13 @@
+{
+  "name": "avaliacoes-indexador",
+  "dataSourceName": "avaliacoes-blob",
+  "targetIndexName": "avaliacoes-cafeteria",
+  "parameters": {
+    "configuration": {
+      "parsingMode": "jsonArray"
+    }
+  },
+  "fieldMappings": [
+    {"sourceFieldName":"id","targetFieldName":"id"}
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "avaliacoes-cafeteria",
+  "fields": [
+    {"name":"id","type":"Edm.String","key":true,"searchable":false,"filterable":true,"sortable":true,"facetable":false,"retrievable":true},
+    {"name":"unidade","type":"Edm.String","searchable":false,"filterable":true,"sortable":false,"facetable":true,"retrievable":true},
+    {"name":"nota","type":"Edm.Int32","searchable":false,"filterable":true,"sortable":true,"facetable":true,"retrievable":true},
+    {"name":"titulo","type":"Edm.String","searchable":true,"filterable":false,"sortable":false,"facetable":false,"retrievable":true},
+    {"name":"conteudo","type":"Edm.String","searchable":true,"filterable":false,"sortable":false,"facetable":false,"retrievable":true}
+  ]
+}

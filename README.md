@@ -10,7 +10,7 @@ Laboratório da DIO sobre mineração de conhecimento. O cenário usa oito avali
 | Indexação | Índice de texto para o conteúdo e campos estruturados para unidade e nota | A consulta de inventário recuperou os oito IDs |
 | Exploração | Busca por termos, frase exata, filtro e ordenação | Seis consultas com resultados registrados |
 
-As verificações acima foram executadas localmente com SQLite FTS5. O [roteiro do Azure](docs/azure.md) descreve como reproduzir a ingestão no Blob Storage e a consulta no Search Explorer.
+As verificações foram executadas localmente com SQLite FTS5 e em um serviço Azure AI Search Free. No Azure, os oito documentos foram enviados diretamente pela API, e as seis consultas produziram as mesmas contagens e correspondências no Search Explorer. O [registro do Azure](docs/azure.md) detalha a execução e inclui o roteiro para Blob Storage e enriquecimento com IA.
 
 ## Reproduzir a prática local
 
@@ -24,7 +24,7 @@ O script lê o [corpus sintético](dados/avaliacoes.json), carrega os dados em m
 
 ## Resultados e insights
 
-| Consulta | Total local | IDs retornados |
+| Consulta | Total no SQLite e no Azure | IDs retornados |
 | --- | ---: | --- |
 | Inventário | 8 | av-01 a av-08 |
 | Termo `café` no conteúdo | 4 | av-01, av-02, av-06, av-07 |
@@ -36,7 +36,7 @@ O script lê o [corpus sintético](dados/avaliacoes.json), carrega os dados em m
 - A busca por frase perdeu dois relatos de café frio. Nos textos, as expressões eram “café chegou frio” e “café estava frio”. Exigir os dois termos recuperou os documentos em ambos os casos.
 - A busca por `café` deixou de fora a avaliação do cappuccino. A escolha de palavras do cliente interfere na cobertura. Um mapa de sinônimos ou busca semântica seria uma hipótese para um experimento posterior.
 - O filtro por nota revelou um pedido incompleto na Vila Nova que a consulta sobre café frio não alcançou. Metadados numéricos e texto livre respondem a perguntas diferentes.
-- A amostra tem oito documentos sintéticos. As contagens demonstram o comportamento das consultas e servem como referência para o teste no Azure.
+- A amostra tem oito documentos sintéticos. As contagens demonstram o comportamento das consultas e servem como referência para reproduzir o teste.
 
 ## Arquivos
 
@@ -48,7 +48,7 @@ O script lê o [corpus sintético](dados/avaliacoes.json), carrega os dados em m
 | [consultas/search-explorer.json](consultas/search-explorer.json) | Consultas para copiar ao Search Explorer |
 | [scripts/lab_local.py](scripts/lab_local.py) | Ingestão, indexação e execução local |
 | [docs/resultados-locais.json](docs/resultados-locais.json) | Evidência da execução local |
-| [docs/azure.md](docs/azure.md) | Procedimento no portal e extensão com IA |
+| [docs/azure.md](docs/azure.md) | Evidência no Azure, roteiro de ingestão por Blob e extensão com IA |
 
 ## Referências
 

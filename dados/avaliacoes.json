@@ -1,0 +1,10 @@
+[
+  {"id":"av-01","unidade":"Centro","nota":5,"titulo":"Café e atendimento","conteudo":"O café chegou quente e o atendimento foi rápido."},
+  {"id":"av-02","unidade":"Centro","nota":2,"titulo":"Espera no balcão","conteudo":"O atendimento demorou e o café chegou frio."},
+  {"id":"av-03","unidade":"Centro","nota":4,"titulo":"Bom para trabalhar","conteudo":"O ambiente é silencioso e tem tomadas perto das mesas."},
+  {"id":"av-04","unidade":"Jardins","nota":5,"titulo":"Opções no cardápio","conteudo":"O cappuccino estava cremoso e havia opção de leite vegetal."},
+  {"id":"av-05","unidade":"Jardins","nota":3,"titulo":"Fila no sábado","conteudo":"O atendimento foi cordial, mas a fila era longa."},
+  {"id":"av-06","unidade":"Jardins","nota":2,"titulo":"Pedido frio","conteudo":"O café estava frio e a mesa ainda estava suja."},
+  {"id":"av-07","unidade":"Vila Nova","nota":4,"titulo":"Pausa no trabalho","conteudo":"O café estava quente e o ambiente era tranquilo."},
+  {"id":"av-08","unidade":"Vila Nova","nota":1,"titulo":"Pedido com atraso","conteudo":"O atendimento demorou e faltou um item do pedido."}
+]
